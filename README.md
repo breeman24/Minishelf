@@ -135,6 +135,8 @@ Pressing **Menu** opens KOReader's own menu with a Minishelf tab (a four-book sh
    ├── minishelf_view.lua
    ├── minishelf_editor.lua
    └── minishelf_epub.lua
+   └── minishelf_lookup.lua
+   └── minishelf_restart.lua
    ```
 4. Eject the device and **fully restart KOReader**.
 5. Open it from **Tools → Minishelf** (the top menu, Tools tab).
