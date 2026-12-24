@@ -159,7 +159,7 @@ To install them, copy the font files into `koreader/fonts/` and fully restart KO
 
 ```lua
 local LABEL_FONT = "roboto-condensed-semibold.ttf"  -- titles under covers
-local BRAND_FONT = "BelightScript.otf"                  -- "Minishelf" in the footer
+local BRAND_FONT = "BelightScript.otf"              -- "Minishelf" in the footer
 local TITLE_FONT = "BelightScript.otf"              -- large title in the header
 ```
 
