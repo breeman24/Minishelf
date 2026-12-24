@@ -1,7 +1,7 @@
 # Minishelf
 Minimal KOReader bookshelf theme plugin made for Kindle 3 Keyboard
 
-**Version 1.0**
+**Version 1.X**
 
 A compact, bookshelf-style launcher plugin for [KOReader](https://github.com/koreader/koreader), built for keyboard e-readers such as the Kindle 3. It replaces the file list with a grid of covers, a header showing the selected book, and tabs for browsing by history, series, author, genre and folder. It also includes a metadata editor that writes changes back into the EPUB itself.
 
