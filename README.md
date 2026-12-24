@@ -215,8 +215,8 @@ If you try Minishelf on a device other than the Kindle 3, please open an issue w
 
 ## Credits
 
-Inspired by the Bookshelf plugin for KOReader [https://github.com/AndyHazz/bookshelf.koplugin]. Built for [KOReader](https://github.com/koreader/koreader).
+Inspired by the [Bookshelf plugin for KOReader](https://github.com/AndyHazz/bookshelf.koplugin). Built for [KOReader](https://github.com/koreader/koreader).
 
 ## License
 
-<!-- Choose a license and add it here, for example MIT. -->
+MIT [LICENSE](https://github.com/breeman24/Minishelf/blob/main/LICENSE)
