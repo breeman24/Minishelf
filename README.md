@@ -213,6 +213,10 @@ If you try Minishelf on a device other than the Kindle 3, please open an issue w
 - whether you use keys or touch
 - what worked, what didn't, and any relevant lines from `koreader/crash.log`
 
+## AI assistance
+
+This project was coded with assistance from Claude Sonnet 5.5 (Anthropic). The design decisions, testing on a real Kindle 3 and the final choices were made by the author. All code was tested on the device by the author, and bug reports are welcome.
+
 ## Credits
 
 Inspired by the [Bookshelf plugin for KOReader](https://github.com/AndyHazz/bookshelf.koplugin). Built for [KOReader](https://github.com/koreader/koreader).
