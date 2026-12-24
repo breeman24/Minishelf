@@ -8,12 +8,12 @@ A compact, bookshelf-style launcher plugin for [KOReader](https://github.com/kor
 Inspired by the Bookshelf plugin. A miniature bookshelf in the palm of your hand.
 
 <p align="center">
-  <img width="450" alt="Minishelf screenshot 1" src="https://github.com/user-attachments/assets/0a84a835-7be1-4eab-a416-4060b79d41f3" />
-  <img width="450" alt="Minishelf screenshot 2" src="https://github.com/user-attachments/assets/1765cfb6-9c6f-4867-908c-f442ee668cb6" />
-  <img width="450" alt="Minishelf screenshot 3" src="https://github.com/user-attachments/assets/773ca261-7452-4659-a34d-7b303a805218" />
-  <img width="450" alt="Minishelf screenshot 4" src="https://github.com/user-attachments/assets/f2f49843-e617-40aa-8101-ac5a67a45656" />
-  <img width="450" alt="Minishelf screenshot 5" src="https://github.com/user-attachments/assets/6c570159-6481-4aea-92a5-053126d48a84" />
-  <img width="450" alt="Minishelf screenshot 6" src="https://github.com/user-attachments/assets/710f5dec-1fe2-4c39-8c3b-cfaf3f677cb1" /><br/><br/>
+  <img width="250" alt="Minishelf screenshot 1" src="https://github.com/user-attachments/assets/0a84a835-7be1-4eab-a416-4060b79d41f3" />
+  <img width="250" alt="Minishelf screenshot 2" src="https://github.com/user-attachments/assets/1765cfb6-9c6f-4867-908c-f442ee668cb6" />
+  <img width="250" alt="Minishelf screenshot 3" src="https://github.com/user-attachments/assets/773ca261-7452-4659-a34d-7b303a805218" />
+  <img width="250" alt="Minishelf screenshot 4" src="https://github.com/user-attachments/assets/f2f49843-e617-40aa-8101-ac5a67a45656" />
+  <img width="250" alt="Minishelf screenshot 5" src="https://github.com/user-attachments/assets/6c570159-6481-4aea-92a5-053126d48a84" />
+  <img width="250" alt="Minishelf screenshot 6" src="https://github.com/user-attachments/assets/710f5dec-1fe2-4c39-8c3b-cfaf3f677cb1" /><br/><br/>
    Alternate Grid Layout (5x4)<br/>
   <img width="450" alt="Minishelf screenshot 7" src="https://github.com/user-attachments/assets/9d0429e5-7c37-40be-8a69-bb44d92ed46e" />
 </p>
